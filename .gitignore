@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Auto-generated pipeline outputs (recreated by running the notebooks/scripts).
+# The published copies live in Kanpa_et_al_Cells_2026_Results/.
+01_statistical_analysis_results/
+cv_results/
+figures/
+tables/
+supplementary/
+mirna_enrichment_out/

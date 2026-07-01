@@ -1,0 +1,7 @@
+Feature set,Champion model,OOF AUROC,OOF AUPRC,Sensitivity @ 90% specificity,Sensitivity @ 95% specificity,NRI vs All Clinical,NRI 95% CI lower,NRI 95% CI upper
+All Clinical,RandomForest,0.7733,0.5291,0.3684,0.1053,Ref,—,—
+Lipids,LogisticRegression,0.783,0.5685,0.4211,0.1579,0.8421,0.3731,1.3335
+PC,AdaBoost,0.8273,0.5683,0.3158,0.1579,-0.3158,-0.8044,0.1011
+LPC,RandomForest,0.7548,0.4992,0.4737,0.2632,-0.0175,-0.5556,0.4899
+Ceramides,RandomForest,0.7895,0.5109,0.4211,0.1579,0.0526,-0.4958,0.5863
+OxPL,LogisticRegression,0.6842,0.403,0.2632,0.0526,0.0,-0.5326,0.5264

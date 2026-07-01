@@ -1,0 +1,33 @@
+Partner 1,Partner 2,r (ACS),r (CCS),Δr (ACS − CCS),Δz statistic,p-value,FDR q-value,FDR significant,Direction,P1 annotated,P2 annotated
+UK1059,UK1058,1.0,0.9998,0.0002,9.2579,0.000e+00,0.000e+00,True,strengthened,False,False
+UK1649,UK1648,1.0,0.9994,0.0006,11.3732,0.000e+00,0.000e+00,True,strengthened,False,False
+UK672,UK671,1.0,0.9984,0.0016,12.9836,0.000e+00,0.000e+00,True,strengthened,False,False
+UK1572,OxPE(P-16:0/14-HAdA),-0.8754,0.0602,-0.9357,-4.9754,6.510e-07,7.301e-03,True,inverted,False,True
+UK1629,UK1630,0.993,0.9995,-0.0066,-4.8166,1.460e-06,1.310e-02,True,weakened,False,False
+UK1572,UK555,-0.8561,0.0567,-0.9129,-4.6919,2.710e-06,1.754e-02,True,inverted,False,False
+UK2123,UK2124,0.9842,0.9989,-0.0147,-4.6896,2.740e-06,1.754e-02,True,weakened,False,False
+UK2664,UK36,0.9281,0.3216,0.6064,4.6053,4.120e-06,2.309e-02,True,strengthened,False,False
+UK639,OxPS (826),0.5404,0.9561,-0.4158,-4.546,5.470e-06,2.725e-02,True,weakened,False,True
+UK1197,UK678,0.7649,-0.2619,1.0268,4.4831,7.360e-06,3.300e-02,True,inverted,False,False
+UK1679,113-HODE,-0.7737,0.2359,-1.0096,-4.4612,8.150e-06,3.322e-02,True,inverted,False,True
+UK169,UK2615,-0.7947,0.1683,-0.9631,-4.406,1.050e-05,3.936e-02,True,inverted,False,False
+UK1159,UK1415,0.993,0.9219,0.0711,4.2966,1.730e-05,5.983e-02,True,strengthened,False,False
+UK2802,OxPS (826),0.414,0.929,-0.5149,-4.252,2.120e-05,6.788e-02,True,weakened,False,True
+OxPE (766),UK2802,0.4316,0.9288,-0.4973,-4.1736,3.000e-05,8.479e-02,True,weakened,True,False
+PC 18:0,PC 10:0-20:4,0.9474,0.5498,0.3976,4.1716,3.020e-05,8.479e-02,True,strengthened,True,True
+OxPI (901),OxPS (826),0.6211,0.9565,-0.3355,-4.1331,3.580e-05,9.440e-02,True,weakened,True,True
+hsamiR206NND,UK1118,0.7214,-0.2382,0.9595,4.0519,5.080e-05,1.102e-01,False,inverted,True,False
+UK678,PE 16:0p/14-HDOHE,0.6719,-0.3149,0.9868,4.0058,6.180e-05,1.260e-01,False,inverted,False,True
+FA 8:0,UK1358,-0.8,0.0069,-0.8069,-3.8841,1.027e-04,1.772e-01,False,inverted,True,False
+UK1572,113-HODE,-0.7386,0.1458,-0.8844,-3.8442,1.209e-04,1.937e-01,False,inverted,False,True
+UK1572,OxPI (901),-0.7544,0.1073,-0.8617,-3.8323,1.270e-04,1.961e-01,False,inverted,False,True
+UK1679,OxPS (826),-0.7807,0.0348,-0.8155,-3.8013,1.440e-04,2.083e-01,False,inverted,False,True
+UK1625,113-HODE,-0.7789,0.029,-0.8079,-3.765,1.665e-04,2.334e-01,False,inverted,False,True
+UK1572,PE 16:0/14-HDOHE1,-0.714,0.1574,-0.8714,-3.7032,2.129e-04,2.716e-01,False,inverted,False,True
+OxPI (899),OxPS (826),0.6579,0.9509,-0.293,-3.6972,2.180e-04,2.716e-01,False,weakened,True,True
+PC 10:0-20:4,PC 24:0,0.9298,0.547,0.3828,3.6644,2.480e-04,2.840e-01,False,strengthened,True,True
+UK1625,OxPE (766),-0.7789,-0.0012,-0.7777,-3.6589,2.533e-04,2.840e-01,False,strengthened,False,True
+UK1572,OxPC 18:0-20:4+1O,-0.7474,0.0552,-0.8025,-3.5912,3.292e-04,3.164e-01,False,inverted,False,True
+UK1745,TG 14:0-16:0-18:3,0.686,-0.1752,0.8612,3.5741,3.514e-04,3.164e-01,False,inverted,False,True
+DG 8:0-10:0,hsamiR378a3p,-0.5836,0.3343,-0.9179,-3.5679,3.598e-04,3.164e-01,False,inverted,True,True
+OxPS (826),UK606,0.6193,0.9394,-0.3201,-3.5449,3.927e-04,3.253e-01,False,weakened,True,False

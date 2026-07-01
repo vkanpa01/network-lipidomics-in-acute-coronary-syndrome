@@ -1,0 +1,33 @@
+Variable,Type,ACS (n=19),CCS (n=57),p-value,FDR q-value,Test
+Age (years),Continuous,72.63 ± 12.10,69.61 ± 10.49,0.3394,0.7291,Welch t-test
+BMI (kg/m²),Continuous,27.54 ± 5.76,27.37 ± 3.72,0.9161,1.0000,Welch t-test
+RBC (×10⁶/µL),Continuous,3.63 ± 0.94,4.43 ± 0.51,0.0020,0.0635,Welch t-test
+Haematocrit (%),Continuous,31.84 ± 8.22,37.47 ± 6.12,0.0113,0.1211,Welch t-test
+Haemoglobin (g/dL),Continuous,11.58 ± 2.33,13.66 ± 4.41,0.0113,0.1211,Welch t-test
+MCH (pg),Continuous,30.25 ± 2.13,29.26 ± 4.05,0.1847,0.5389,Welch t-test
+MCHC (g/dL),Continuous,34.49 ± 1.22,34.69 ± 1.23,0.5380,0.7485,Welch t-test
+MCV (fL),Continuous,87.65 ± 4.96,85.90 ± 4.55,0.1853,0.5389,Welch t-test
+RDW (%),Continuous,14.01 ± 1.71,13.34 ± 0.95,0.1154,0.4688,Welch t-test
+MPV (fL),Continuous,10.19 ± 0.67,10.47 ± 0.83,0.1603,0.5389,Welch t-test
+Platelets (×10³/µL),Continuous,227.32 ± 81.10,223.73 ± 59.97,0.8610,1.0000,Welch t-test
+Platelet count (×10⁶),Continuous,243.16 ± 119.27,223.93 ± 95.48,0.5291,0.7485,Welch t-test
+Leukocytes (×10³/µL),Continuous,8534.74 ± 3926.93,7556.25 ± 2114.30,0.3115,0.7291,Welch t-test
+CRP (mg/L),Continuous,4.49 ± 6.83,1.30 ± 3.83,0.0658,0.3507,Welch t-test
+Creatinine (mg/dL),Continuous,1.02 ± 0.34,1.17 ± 1.02,0.3418,0.7291,Welch t-test
+eGFR/MDRD (mL/min/1.73m²),Continuous,78.12 ± 43.55,71.28 ± 22.72,0.5190,0.7485,Welch t-test
+INR,Continuous,1.13 ± 0.25,1.08 ± 0.23,0.4394,0.7485,Welch t-test
+PTT (s),Continuous,38.05 ± 34.09,25.14 ± 5.25,0.1172,0.4688,Welch t-test
+AST/GOT (U/L),Continuous,44.06 ± 37.84,21.26 ± 9.32,0.0212,0.1692,Welch t-test
+ALT/GPT (U/L),Continuous,35.21 ± 47.51,27.80 ± 28.41,0.5275,0.7485,Welch t-test
+LDH (U/L),Continuous,196.26 ± 63.80,191.77 ± 40.28,0.7757,0.9547,Welch t-test
+"Male sex, n (%)",Binary,14 (74%),44 (77%),0.7620,0.9547,Fisher exact
+"Arterial hypertension, n (%)",Binary,15 (79%),45 (79%),1.0000,1.0000,Fisher exact
+"Hyperlipidaemia, n (%)",Binary,7 (37%),29 (51%),0.4267,0.7485,Fisher exact
+"Diabetes mellitus, n (%)",Binary,6 (32%),17 (30%),1.0000,1.0000,Fisher exact
+"Current smoker, n (%)",Binary,3 (16%),13 (23%),0.7469,0.9547,Fisher exact
+"Ex-smoker (>6 months), n (%)",Binary,2 (11%),8 (14%),1.0000,1.0000,Fisher exact
+"Obesity, n (%)",Binary,6 (32%),35 (61%),0.0336,0.2150,Fisher exact
+"Atrial fibrillation, n (%)",Binary,5 (26%),11 (19%),0.5278,0.7485,Fisher exact
+"Previous CABG, n (%)",Binary,2 (11%),8 (14%),1.0000,1.0000,Fisher exact
+"Previous MI, n (%)",Binary,2 (11%),15 (26%),0.2105,0.5614,Fisher exact
+"Chronic kidney disease, n (%)",Binary,4 (21%),7 (12%),0.4518,0.7485,Fisher exact

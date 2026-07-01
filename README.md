@@ -1,0 +1,126 @@
+# ACS Lipidomics Stratification — Analysis Pipeline
+
+Reproducible analysis code, input data, and figure/table generation for the
+lipidomic and miRNA stratification of acute coronary syndrome (ACS) patients.
+
+**Paper:** Kanpa et al., *Cells* **2026**, *15*(13), 1190.
+<https://www.mdpi.com/2073-4409/15/13/1190>
+
+---
+
+## 1. Directory structure
+
+```
+.
+├── input/                          # External raw inputs (irreplaceable — do not delete)
+│   ├── ACS_dataset.csv             #   primary lipidomics + clinical dataset
+│   ├── ACS_statin_dataset.csv      #   statin sensitivity sub-analysis
+│   ├── miRNA_subset.csv            #   miRNA data (ontology step)
+│   └── All_feature_importances.csv #   precomputed ML importances (input to fig_4)
+│
+├── LION_Lipid_Ontology/            # LION web-tool enrichment downloads (provenance)
+│   └── LION-enrichment-report-job1/
+│       └── LION-enrichment-detailed-job.csv   # read by fig_3
+│
+├── 01_statistical_analysis.py      # STEP 1  differential stats, clustering, networks (CLI)
+├── 3_ontology.ipynb                # lipid/miRNA ontology enrichment (see caveats §5)
+├── fig_4_5.ipynb                   # STEP 2  ML cross-validation → cv_results/*.pkl
+├── fig_1.ipynb  fig_2.ipynb  fig_3.ipynb  fig_4.ipynb   # main figures
+├── assemble_S4.ipynb               # assembles combined supplementary panels
+├── table_formatter.ipynb           # main-text tables 1–4
+├── statin_sensitivity_glm.ipynb    # statin sensitivity GLM
+│
+├── cv_toolkit.py                   # ML cross-validation library
+├── lipid_nomenclature.py           # lipid-name parsing helpers (imported by figures)
+│
+├── requirements.txt                # pinned dependencies
+├── setup_env.sh                    # one-command environment setup
+├── README.md                       # this file
+│
+└── Kanpa_et_al_Cells_2026_Results/ # Frozen snapshot of published outputs
+    ├── Main_Figures/               #   figure_1 … figure_5
+    ├── Main_Tables/                #   table_1–4 (.xlsx + .csv)
+    ├── Supplementary_Figures/      #   S1–S5 and combined panels
+    ├── Supplementary_Data/         #   Supplemental_Figure_*_Data.xlsx
+    └── Supplementary_Tables/       #   S1/S2/S4 + feature-importance table
+```
+
+Directories **not** listed above (`01_statistical_analysis_results/`,
+`cv_results/`, `figures/`, `tables/`, `supplementary/`) are **auto-generated**
+when the pipeline runs. The notebooks create them automatically, so you never
+need to make folders by hand. Re-running the pipeline writes fresh copies into
+those working directories; it does **not** overwrite the
+`Kanpa_et_al_Cells_2026_Results/` snapshot.
+
+---
+
+## 2. Environment setup
+
+Requires **Python 3.10+** (3.13 recommended). From the project root:
+
+```bash
+bash setup_env.sh
+source .venv/bin/activate
+```
+
+This creates a `.venv/` virtual environment, installs the pinned packages from
+`requirements.txt`, and registers a Jupyter kernel named
+**"Python (ACS Lipidomics)"**.
+
+To also install the optional k-medoids backend (`scikit-learn-extra`; the code
+otherwise falls back to k-means):
+
+```bash
+WITH_KMEDOIDS=1 bash setup_env.sh
+```
+
+---
+
+## 3. How to run the pipeline
+
+Run in this order — later steps consume artifacts written by earlier ones:
+
+| Step | Command / notebook | Reads | Produces |
+|------|--------------------|-------|----------|
+| 1 | `python 01_statistical_analysis.py` | `input/ACS_dataset.csv` | `01_statistical_analysis_results/` |
+| 2 | `fig_4_5.ipynb` (run CV cells) | `input/ACS_dataset.csv` | `cv_results/all_preds.pkl`, `all_comparisons.pkl` |
+| 3 | `fig_1.ipynb`, `fig_2.ipynb`, `fig_3.ipynb`, `fig_4.ipynb` | step 1 & 2 outputs, `input/`, LION | `figures/`, `supplementary/` |
+| 4 | `assemble_S4.ipynb` | step 3 figure panels | combined supplementary panels |
+| 5 | `table_formatter.ipynb` | step 1 & 2 outputs | `tables/` |
+| 6 | `statin_sensitivity_glm.ipynb` | `input/ACS_statin_dataset.csv` | statin GLM output |
+
+Launch the notebooks with `jupyter lab` and select the
+**"Python (ACS Lipidomics)"** kernel.
+
+---
+
+## 4. Inputs vs. generated files
+
+- **External inputs (irreplaceable):** everything in `input/` and the LION file
+  `LION_Lipid_Ontology/…/LION-enrichment-detailed-job.csv`. No script can
+  regenerate these — keep them.
+- **Regenerable intermediates:** `01_statistical_analysis_results/` (from
+  `input/ACS_dataset.csv`) and `cv_results/*.pkl` (from `input/ACS_dataset.csv`
+  via `fig_4_5.ipynb`). Safe to delete; rebuilt by re-running the pipeline.
+
+---
+
+## 5. Reproducibility caveats
+
+- **`3_ontology.ipynb` is not fully re-runnable.** Several of its upstream
+  inputs (e.g. miRNA-target and enrichment tables from external tools) are not
+  distributed with this repository. The `LION_Lipid_Ontology/` folder is kept as
+  provenance, and `fig_3` only needs the preserved
+  `LION-enrichment-detailed-job.csv`.
+- **`Main_Figures/figure_4/` panels and `Supplementary_Tables/` (S1/S2/S4)** in
+  the snapshot were produced by earlier tooling and are not regenerated by the
+  current notebooks; the snapshot is their authoritative copy.
+
+---
+
+## 6. Contact
+
+Questions, issues, or data requests:
+
+**Vivek Kanpa** — <vivek.kanpa@icahn.mssm.edu>
+Icahn School of Medicine at Mount Sinai
